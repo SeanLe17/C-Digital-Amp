@@ -1,0 +1,15 @@
+build/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
